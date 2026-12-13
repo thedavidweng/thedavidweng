@@ -33,6 +33,7 @@ Developer, designer, and content creator in Vancouver.
 - [qualtrics-cli](https://github.com/thedavidweng/qualtrics-cli) - Agent-friendly Qualtrics CLI with offline Markdown-to-QSF survey compiler ([docs](https://app.blahaj.uk/qualtrics-cli/))
 - [cod4-cn-patch](https://github.com/thedavidweng/cod4-cn-patch) - Call of Duty 4 Chinese localization patch
 - [hermes-dashboard-theme-porcelain](https://github.com/thedavidweng/hermes-dashboard-theme-porcelain) - Porcelain-themed dashboard theme for Hermes Agent
+- [beli-cli](https://github.com/thedavidweng/beli-cli) - Local, agent-friendly Beli CLI for search, rankings, lists, review and photo export, and Google Maps migration ([docs](https://app.blahaj.uk/beli-cli/))
 
 ### Contributed To
 
